@@ -1,0 +1,23 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: cyrus2_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-cyrus_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-cyrus_dev_password}
+      POSTGRES_DB: ${POSTGRES_DB:-cyrus_forensics}
+    ports:
+      - "${POSTGRES_PORT:-5433}:5432"
+    volumes:
+      - cyrus_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-cyrus_user} -d ${POSTGRES_DB:-cyrus_forensics}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 5s
+
+volumes:
+  cyrus_pgdata:
+    name: cyrus2_pgdata

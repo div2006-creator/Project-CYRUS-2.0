@@ -1,0 +1,27 @@
+SYNTHETIC DEMONSTRATION DATA - FICTIONAL CASE FOR CYRUS 2.0 HACKATHON DEMO
+======================================================================
+EMAIL ARTIFACT 1 - FRAUD DISPUTE ESCALATION (SYNTHETIC)
+From: ananya.verma.demo@syntheticmail.in
+To: accounts.alert@fictionalbank.in
+Date: 2026-04-02 09:15:00 +05:30
+Subject: Unauthorized transfer UTR20260402991001 from account 309000001100
+
+Hello Security Desk,
+I am reporting an unauthorized debit of INR 15000 from my account 309000001100
+at 01:45 IST today following a call from +91 9811002233. Please freeze downstream
+settlement into account 918000001122.
+Regards,
+Ananya Verma (+91 9820001100)
+
+----------------------------------------------------------------------
+EMAIL ARTIFACT 2 - RECOVERED DRAFT / PARTIAL METADATA (SYNTHETIC)
+From: rohan.deshmukh.demo@syntheticmail.in
+To: kiran.mehta.demo@syntheticmail.in
+Date: early April 2026 (exact timestamp unavailable in draft header)
+Subject: Settlement confirmation for SBIN0004123 / 409000008844
+
+Kiran Mehta,
+Keep account 409000008844 (IFSC SBIN0004123) active in Kavi Nagar, Ghaziabad for
+split clearing from 918000001122. Contact backup line +91 9877009988 after the
+RTGS batch clears.
+- Rohan Deshmukh (rohan.deshmukh.demo@syntheticmail.in)

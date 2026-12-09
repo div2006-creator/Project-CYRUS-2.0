@@ -1,0 +1,43 @@
+{
+  "case_number": "CYRUS-DEMO-001",
+  "title": "Digital Financial Fraud Investigation",
+  "classification": "SYNTHETIC_DEMONSTRATION_DATA",
+  "description": "SYNTHETIC DEMONSTRATION CASE: Multi-channel financial fraud and CDR investigation bundle created for CYRUS 2.0 Surakshit Bharat Innovation Challenge.",
+  "evidence_files": [
+    {
+      "filename": "fir_report.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 3090,
+      "sha256": "d33cd6df9bef119d3aa623ce077de6cb67d6ad65acfa4d011a5a374e39e9db9b",
+      "synthetic_notice": "SYNTHETIC DEMONSTRATION DATA - FICTIONAL CASE FOR CYRUS 2.0 HACKATHON DEMO"
+    },
+    {
+      "filename": "cdr_records.csv",
+      "mime_type": "text/csv",
+      "size_bytes": 1078,
+      "sha256": "e564f6ea03ff4b4a87383caaf6117ee20bb51d73f368aea3577ce670148b77f6",
+      "synthetic_notice": "SYNTHETIC DEMONSTRATION DATA - FICTIONAL CASE FOR CYRUS 2.0 HACKATHON DEMO"
+    },
+    {
+      "filename": "bank_transactions.csv",
+      "mime_type": "text/csv",
+      "size_bytes": 1122,
+      "sha256": "6bd26dfc606034e912f922b71bcecbb87a1ad9233b948b531f68fc8207cfdea9",
+      "synthetic_notice": "SYNTHETIC DEMONSTRATION DATA - FICTIONAL CASE FOR CYRUS 2.0 HACKATHON DEMO"
+    },
+    {
+      "filename": "email_records.txt",
+      "mime_type": "text/plain",
+      "size_bytes": 1275,
+      "sha256": "e21e6fe6ec4c9daf65de99337c6e8a568470f2d8d2e7b7ae7315e552607e94a7",
+      "synthetic_notice": "SYNTHETIC DEMONSTRATION DATA - FICTIONAL CASE FOR CYRUS 2.0 HACKATHON DEMO"
+    },
+    {
+      "filename": "supplementary_evidence.json",
+      "mime_type": "application/json",
+      "size_bytes": 1675,
+      "sha256": "df2b88b30a2cad2efa346fe0276323d97239909ee926c310ccf132f3682522f2",
+      "synthetic_notice": "SYNTHETIC DEMONSTRATION DATA - FICTIONAL CASE FOR CYRUS 2.0 HACKATHON DEMO"
+    }
+  ]
+}

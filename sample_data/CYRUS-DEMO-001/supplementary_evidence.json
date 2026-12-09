@@ -1,0 +1,50 @@
+{
+  "disclaimer": "SYNTHETIC DEMONSTRATION DATA - FICTIONAL CASE FOR CYRUS 2.0 HACKATHON DEMO",
+  "case_number": "CYRUS-DEMO-001",
+  "generated_for": "Surakshit Bharat Innovation Challenge",
+  "email_exchange_logs": [
+    {
+      "log_id": "MAIL-LOG-01",
+      "timestamp": "2026-04-02T09:15:00+05:30",
+      "sender_email": "ananya.verma.demo@syntheticmail.in",
+      "receiver_email": "accounts.alert@fictionalbank.in",
+      "subject": "Dispute UTR20260402991001"
+    },
+    {
+      "log_id": "MAIL-LOG-02",
+      "timestamp": "2026-04-06T22:10:00+05:30",
+      "sender_email": "rohan.deshmukh.demo@syntheticmail.in",
+      "receiver_email": "kiran.mehta.demo@syntheticmail.in",
+      "subject": "RTGS Batch 409000008844"
+    }
+  ],
+  "reserve_settlement_check": [
+    {
+      "utr": "UTR20260406991007",
+      "txn_date": "2026-04-07T09:40:00+05:30",
+      "account_holder": "Kiran Mehta",
+      "from_account": "409000008844",
+      "beneficiary": "Shell Holdings Demo",
+      "to_account": "501000007733",
+      "ifsc": "HDFC0001842",
+      "amount_inr": "12500",
+      "tower_location": "Kavi Nagar, Ghaziabad"
+    }
+  ],
+  "subscriber_kyc_notes": [
+    {
+      "person": "Rohan Deshmukh",
+      "phone": "+919811002233",
+      "email": "rohan.deshmukh.demo@syntheticmail.in",
+      "registered_city": "Sector 18, Noida",
+      "verification_status": "SYNTHETIC_DEMO_RECORD"
+    },
+    {
+      "person": "Kiran Mehta",
+      "phone": "+919833004455",
+      "email": "kiran.mehta.demo@syntheticmail.in",
+      "registered_city": "Kavi Nagar, Ghaziabad",
+      "verification_status": "SYNTHETIC_DEMO_RECORD"
+    }
+  ]
+}
